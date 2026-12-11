@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:2563EB,100:06B6D4&height=220&section=header&text=Sunil%20Sharma%20%7C%20SS%20Bots&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=Python%20%26%20Telegram%20Bot%20Developer%20%E2%80%A2%20Automation%20%26%20Cloud%20Deployment&descAlignY=62&descSize=16&animation=fadeIn" width="100%" />
+<img src="https://iili.io/oI4dyt1.jpg" width="100%" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=06B6D4&center=true&vCenter=true&width=720&lines=Building+High-Speed+Telegram+Bots+%26+Automation+Tools;File+Store%2C+Media+Processing%2C+Leech+%26+Force-Sub+Systems;Available+for+Custom+Bot+Development+%26+Freelance+Work!" alt="Typing SVG" />
