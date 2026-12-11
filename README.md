@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="https://iili.io/oI4dyt1.jpg" width="100%" />
+<img src="https://iili.io/oI4dyt1.jpg" width="165" alt="SunilSSBots Logo" />
+
+<h1>Sunil Sharma | SS Bots</h1>
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=06B6D4&center=true&vCenter=true&width=720&lines=Building+High-Speed+Telegram+Bots+%26+Automation+Tools;File+Store%2C+Media+Processing%2C+Leech+%26+Force-Sub+Systems;Available+for+Custom+Bot+Development+%26+Freelance+Work!" alt="Typing SVG" />
@@ -96,8 +98,8 @@ Hi, I'm **Sunil Sharma** (**SS Bots**) — a **Python & Telegram Bot Developer**
 ## 📊 GitHub Analytics
 
 <div align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=SunilSSBots&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B1120&title_color=06B6D4&icon_color=3B82F6&text_color=E2E8F0" alt="GitHub Stats" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SunilSSBots&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B1120&title_color=06B6D4&text_color=E2E8F0" alt="Top Languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=SunilSSBots&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B1120&title_color=06B6D4&icon_color=3B82F6&text_color=E2E8F0" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SunilSSBots&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B1120&title_color=06B6D4&text_color=E2E8F0" alt="Top Languages" />
 </div>
 
 <div align="center">
