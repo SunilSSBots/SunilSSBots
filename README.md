@@ -12,7 +12,7 @@
   <a href="https://t.me/Sunil_Sharma_2_0_Bot"><img src="https://img.shields.io/badge/Hire%20Me%20on%20Telegram-@Sunil__Sharma__2__0__Bot-2563EB?style=for-the-badge&logo=telegram&logoColor=white" alt="Hire Me" /></a>
   <a href="https://t.me/SSBotsUpdates"><img src="https://img.shields.io/badge/Updates%20Channel-@SSBotsUpdates-06B6D4?style=for-the-badge&logo=telegram&logoColor=white" alt="Channel" /></a>
   <a href="https://t.me/SSBotsChatt"><img src="https://img.shields.io/badge/Support%20Group-@SSBotsChatt-10B981?style=for-the-badge&logo=telegram&logoColor=white" alt="Support" /></a>
-  <a href="https://youtube.com"><img src="https://img.shields.io/badge/YouTube-SunilWebTricks-EF4444?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+  <a href="https://www.youtube.com/@SunilWebTricks"><img src="https://img.shields.io/badge/YouTube-SunilWebTricks-EF4444?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
 </p>
 
 <p align="center">
